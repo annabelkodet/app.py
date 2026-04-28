@@ -3,7 +3,6 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
-**Individual Stock Analysis**
 
 stock = "AAPL"
 data = yf.download(stock, period="6mo")
@@ -54,7 +53,6 @@ elif latest_rsi < 30:
 else:
     print("Neutral")
 
-## VOLATILITY
 
 data['Returns'] = data['Close'].pct_change()
 
@@ -73,8 +71,6 @@ elif latest_vol >= 0.25:
 else:
     print("Low Volatility (<25%)")
 
-
-**Portfolio Performance Dashboard**
 
 Portfolio = {'AAPL':0.25,
              'MSFT':0.20,
@@ -112,7 +108,6 @@ benchmark = benchmark['Close']
 prices.head()
 benchmark.head()
 
-# returns
 daily_returns=prices.pct_change().dropna()
 benchmark_returns=benchmark.pct_change().dropna()
 
