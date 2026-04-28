@@ -73,8 +73,6 @@ elif latest_vol >= 0.25:
 else:
     print("Low Volatility (<25%)")
 
-Trading recommendation:
-We recommend holding the stock because our RSI is neutral suggesting there's no strong upward or downward movement meaning stable price. Our volatility also suggests stable price along with lower short-term risks.
 
 **Portfolio Performance Dashboard**
 
